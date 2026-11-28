@@ -24,6 +24,15 @@ const {
 		<meta name="description" content={description} />
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
+		{import.meta.env.PROD && (
+			<script
+				is:inline
+				defer
+				src="https://cloud.umami.is/script.js"
+				data-website-id="60a56529-1b41-402e-961b-c3f5a00592ac"
+				data-domains="shawnguo.dev,www.shawnguo.dev"
+			></script>
+		)}
 	</head>
 	<body>
 		<Header />
